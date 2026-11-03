@@ -1,0 +1,21 @@
+{
+  "name": "pinnacle-block-theme",
+  "version": "1.0.0",
+  "main": "index.js",
+  "author": "Alexander <alexgeorgegeer@gmail.com>",
+  "license": "MIT",
+  "scripts": {
+    "start": "concurrently -n blocks,css \"yarn start:blocks\" \"yarn start:css\"",
+    "start:blocks": "wp-scripts start --experimental-modules --blocks-manifest --source-path=blocks --output-path=build/blocks",
+    "start:css": "tailwindcss -i ./src/tailwind.css -o ./build/css/theme.css --watch",
+    "build": "yarn build:blocks && yarn build:css",
+    "build:blocks": "wp-scripts build --experimental-modules --blocks-manifest --source-path=blocks --output-path=build/blocks",
+    "build:css": "tailwindcss -i ./src/tailwind.css -o ./build/css/theme.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.4",
+    "@wordpress/scripts": "^37.0.0",
+    "concurrently": "^10.0.6",
+    "tailwindcss": "^4.3.4"
+  }
+}

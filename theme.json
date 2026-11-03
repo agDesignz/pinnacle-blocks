@@ -1,5 +1,13 @@
 {
   "styles": {
+    "spacing": {
+      "padding": {
+        "top": "0",
+        "bottom": "0",
+        "left": "2rem",
+        "right": "2rem"
+      }
+    },
     "typography": { "fontFamily": "var(--wp--preset--font-family--body)" },
     "elements": {
       "heading": {

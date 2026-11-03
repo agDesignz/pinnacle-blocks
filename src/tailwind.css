@@ -3,8 +3,8 @@
 @import "tailwindcss/utilities.css" layer(utilities);
 
 @source "../blocks";
-@source "../patterns";
-@source "../parts";
+/* @source "../patterns";
+@source "../parts"; */
 @source "../templates";
 
 /* Linked to theme.json: fonts + editor-exposed shades */
