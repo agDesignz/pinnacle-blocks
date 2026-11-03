@@ -1,0 +1,100 @@
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+@source "../blocks";
+@source "../patterns";
+@source "../parts";
+@source "../templates";
+
+/* Linked to theme.json: fonts + editor-exposed shades */
+@theme inline {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-black: #000;
+
+  --font-*: initial;
+  --font-display: var(--wp--preset--font-family--display);
+  --font-body: var(--wp--preset--font-family--body);
+
+  --color-teal-400: var(--wp--preset--color--teal-400);
+  --color-teal-500: var(--wp--preset--color--teal-500);
+  --color-teal-600: var(--wp--preset--color--teal-600);
+
+  --color-golden-400: var(--wp--preset--color--golden-400);
+  --color-golden-500: var(--wp--preset--color--golden-500);
+  --color-golden-600: var(--wp--preset--color--golden-600);
+
+  --color-green-400: var(--wp--preset--color--green-400);
+  --color-green-500: var(--wp--preset--color--green-500);
+  --color-green-600: var(--wp--preset--color--green-600);
+
+  --color-sky-blue-400: var(--wp--preset--color--sky-blue-400);
+  --color-sky-blue-500: var(--wp--preset--color--sky-blue-500);
+  --color-sky-blue-600: var(--wp--preset--color--sky-blue-600);
+
+  --color-prussian-blue-400: var(--wp--preset--color--prussian-blue-400);
+  --color-prussian-blue-500: var(--wp--preset--color--prussian-blue-500);
+  --color-prussian-blue-600: var(--wp--preset--color--prussian-blue-600);
+
+  --color-grey-400: var(--wp--preset--color--grey-400);
+  --color-grey-500: var(--wp--preset--color--grey-500);
+  --color-grey-600: var(--wp--preset--color--grey-600);
+}
+
+/* Tailwind-only shades (not in the editor palette) */
+@theme {
+  --color-teal-50: #eaf3fb;
+  --color-teal-100: #d5e7f6;
+  --color-teal-200: #aacfee;
+  --color-teal-300: #80b8e5;
+  --color-teal-700: #1a527f;
+  --color-teal-800: #113655;
+  --color-teal-900: #091b2a;
+  --color-teal-950: #06131e;
+
+  --color-golden-50: #fff8e5;
+  --color-golden-100: #fff1cc;
+  --color-golden-200: #ffe299;
+  --color-golden-300: #ffd466;
+  --color-golden-700: #996e00;
+  --color-golden-800: #664900;
+  --color-golden-900: #332500;
+  --color-golden-950: #241a00;
+
+  --color-green-50: #edf7ee;
+  --color-green-100: #dcefdd;
+  --color-green-200: #b9dfbb;
+  --color-green-300: #95d099;
+  --color-green-700: #2f6a33;
+  --color-green-800: #204622;
+  --color-green-900: #102311;
+  --color-green-950: #0b190c;
+
+  --color-sky-blue-50: #eef2f7;
+  --color-sky-blue-100: #dce6ef;
+  --color-sky-blue-200: #bacdde;
+  --color-sky-blue-300: #97b3ce;
+  --color-sky-blue-700: #314d68;
+  --color-sky-blue-800: #213445;
+  --color-sky-blue-900: #101a23;
+  --color-sky-blue-950: #0b1218;
+
+  --color-prussian-blue-50: #e6f1fe;
+  --color-prussian-blue-100: #cde3fe;
+  --color-prussian-blue-200: #9bc7fd;
+  --color-prussian-blue-300: #69abfc;
+  --color-prussian-blue-700: #034596;
+  --color-prussian-blue-800: #022e64;
+  --color-prussian-blue-900: #011732;
+  --color-prussian-blue-950: #011023;
+
+  --color-grey-50: #f1f1f3;
+  --color-grey-100: #e3e4e8;
+  --color-grey-200: #c7c9d1;
+  --color-grey-300: #acaeb9;
+  --color-grey-700: #464853;
+  --color-grey-800: #2e3038;
+  --color-grey-900: #17181c;
+  --color-grey-950: #101113;
+}

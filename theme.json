@@ -1,0 +1,92 @@
+{
+  "styles": {
+    "typography": { "fontFamily": "var(--wp--preset--font-family--body)" },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--display)"
+        }
+      }
+    }
+  },
+  "settings": {
+    "typography": {
+      "fontFamilies": [
+        {
+          "name": "Alexandria",
+          "slug": "display",
+          "fontFamily": "Alexandria, system-ui, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Alexandria",
+              "fontWeight": "100 900",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/alexandria-var.woff2",
+                "file:./assets/fonts/alexandria-var.woff"
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Montserrat",
+          "slug": "body",
+          "fontFamily": "Montserrat, system-ui, sans-serif",
+          "fontFace": [
+            {
+              "fontFamily": "Montserrat",
+              "fontWeight": "100 900",
+              "fontStyle": "normal",
+              "fontDisplay": "swap",
+              "src": [
+                "file:./assets/fonts/montserrat-var.woff2",
+                "file:./assets/fonts/montserrat-var.woff"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "color": {
+      "defaultPalette": false,
+      "palette": [
+        { "name": "Teal 400", "slug": "teal-400", "color": "#56a0dc" },
+        { "name": "Teal 500", "slug": "teal-500", "color": "#2b88d4" },
+        { "name": "Teal 600", "slug": "teal-600", "color": "#236da9" },
+
+        { "name": "Golden 400", "slug": "golden-400", "color": "#ffc533" },
+        { "name": "Golden 500", "slug": "golden-500", "color": "#ffb700" },
+        { "name": "Golden 600", "slug": "golden-600", "color": "#cc9200" },
+
+        { "name": "Green 400", "slug": "green-400", "color": "#72c077" },
+        { "name": "Green 500", "slug": "green-500", "color": "#4fb056" },
+        { "name": "Green 600", "slug": "green-600", "color": "#3f8d44" },
+
+        { "name": "Sky Blue 400", "slug": "sky-blue-400", "color": "#749abe" },
+        { "name": "Sky Blue 500", "slug": "sky-blue-500", "color": "#5281ad" },
+        { "name": "Sky Blue 600", "slug": "sky-blue-600", "color": "#41678b" },
+
+        {
+          "name": "Prussian Blue 400",
+          "slug": "prussian-blue-400",
+          "color": "#378ffb"
+        },
+        {
+          "name": "Prussian Blue 500",
+          "slug": "prussian-blue-500",
+          "color": "#0573fa"
+        },
+        {
+          "name": "Prussian Blue 600",
+          "slug": "prussian-blue-600",
+          "color": "#045cc8"
+        },
+
+        { "name": "Grey 400", "slug": "grey-400", "color": "#9093a2" },
+        { "name": "Grey 500", "slug": "grey-500", "color": "#74788b" },
+        { "name": "Grey 600", "slug": "grey-600", "color": "#5d606f" }
+      ]
+    }
+  }
+}
