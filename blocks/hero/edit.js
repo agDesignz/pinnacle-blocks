@@ -11,7 +11,7 @@ import "./style.css";
 export default function Edit({ attributes, setAttributes }) {
   const { backgroundId, backgroundUrl, backgroundAlt, focalPoint } = attributes;
   const blockProps = useBlockProps({
-    className: "w-full h-[90dvh] bg-teal-200",
+    className: "w-full h-[90dvh] bg-blue-200",
     style: backgroundUrl
       ? {
           backgroundImage: `url(${backgroundUrl})`,

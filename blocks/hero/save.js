@@ -3,7 +3,7 @@ import { useBlockProps, useInnerBlocksProps } from "@wordpress/block-editor";
 export default function save({ attributes }) {
   const { backgroundUrl, focalPoint } = attributes;
   const blockProps = useBlockProps.save({
-    className: "w-full h-full bg-teal-200",
+    className: "w-full h-full bg-blue-200",
     style: backgroundUrl
       ? {
           backgroundImage: `url(${backgroundUrl})`,
