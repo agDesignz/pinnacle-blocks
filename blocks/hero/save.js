@@ -1,9 +1,10 @@
 import { useBlockProps, useInnerBlocksProps } from "@wordpress/block-editor";
+import Hero from "./hero-view";
 
 export default function save({ attributes }) {
   const { backgroundUrl, focalPoint } = attributes;
   const blockProps = useBlockProps.save({
-    className: "w-full h-full bg-blue-200",
+    className: "hero",
     style: backgroundUrl
       ? {
           backgroundImage: `url(${backgroundUrl})`,
@@ -14,14 +15,6 @@ export default function save({ attributes }) {
         }
       : undefined,
   });
-  //   const innerBlocksProps = useInnerBlocksProps.save({
-  //     className: "hero-content relative z-10",
-  //   });
 
-  return (
-    <section {...blockProps}>
-      {/* <div {...innerBlocksProps} /> */}
-      <h1 className="text-5xl relative z-10">Hero Section Here</h1>
-    </section>
-  );
+  return <Hero blockProps={blockProps} />;
 }

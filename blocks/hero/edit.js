@@ -7,11 +7,12 @@ import {
 } from "@wordpress/block-editor";
 import { Button, PanelBody, PanelRow } from "@wordpress/components";
 import "./style.css";
+import Hero from "./hero-view";
 
 export default function Edit({ attributes, setAttributes }) {
   const { backgroundId, backgroundUrl, backgroundAlt, focalPoint } = attributes;
   const blockProps = useBlockProps({
-    className: "w-full h-[90dvh] bg-blue-200",
+    className: "hero",
     style: backgroundUrl
       ? {
           backgroundImage: `url(${backgroundUrl})`,
@@ -33,7 +34,7 @@ export default function Edit({ attributes, setAttributes }) {
   }
 
   return (
-    <section {...blockProps}>
+    <>
       <InspectorControls>
         <PanelBody title="background" initialOpen={true}>
           <PanelRow>
@@ -53,7 +54,7 @@ export default function Edit({ attributes, setAttributes }) {
           </PanelRow>
         </PanelBody>
       </InspectorControls>
-      <h1 className="text-5xl">Hero Section Here</h1>
-    </section>
+      <Hero blockProps={blockProps} />
+    </>
   );
 }

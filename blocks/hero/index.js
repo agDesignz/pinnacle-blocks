@@ -5,7 +5,7 @@ import Edit from "./edit";
 import save from "./save";
 
 registerBlockType(metadata.name, {
-  //   ...metadata,
+  ...metadata,
   edit: Edit,
   save,
 });
