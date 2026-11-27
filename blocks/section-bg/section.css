@@ -1,0 +1,41 @@
+/* Shell: shared by every variation */
+.pinnacle-section {
+  @apply relative isolate bg-blue-900;
+}
+
+.pinnacle-section__bg {
+  @apply absolute inset-0 -z-10 overflow-hidden;
+}
+.pinnacle-section__bg img {
+  @apply size-full object-cover;
+}
+.pinnacle-section__bg::after {
+  content: "";
+  @apply absolute inset-0 bg-linear-to-tr from-blue-900 to-blue-800/70;
+}
+
+.pinnacle-section__content {
+  @apply relative;
+}
+
+/* Fixed: window onto a viewport-sized image */
+.pinnacle-section.is-fixed {
+  clip-path: inset(0);
+}
+.pinnacle-section.is-fixed .pinnacle-section__bg {
+  @apply fixed;
+}
+
+/* Hero variation */
+.is-variant-hero {
+  @apply h-[90dvh] min-h-[45rem] max-h-[55dvw];
+}
+.is-variant-hero .pinnacle-section__content {
+  @apply h-full pt-26 pb-6 grid gap-6 sm:grid-cols-[1fr_auto] grid-rows-[1fr_auto];
+}
+.is-variant-hero h1 {
+  @apply col-span-full self-center font-display text-3xl xs:text-4xl md:text-5xl text-green-400;
+}
+.is-variant-hero .pinnacle-section__content > p {
+  @apply self-center text-xl text-golden-50;
+}

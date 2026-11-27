@@ -3,7 +3,7 @@
 @import "tailwindcss/preflight.css" layer(base);
 @import "tailwindcss/utilities.css";
 @import "./css/index.css" layer(theme);
-
+@import "../blocks/section-bg/section.css";
 @source "../blocks";
 /* @source "../patterns";
 @source "../parts"; */
