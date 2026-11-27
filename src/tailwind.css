@@ -38,6 +38,9 @@
 
 /* Tailwind-only shades (not in the editor palette) */
 @theme {
+  --breakpoint-xs: 21.875em; /* 350px */
+  --breakpoint-sm: 37.5em; /* 600px */
+
   --color-blue-50: #f3f8ff;
   --color-blue-100: #cce2ff;
   --color-blue-200: #99c5ff;
@@ -79,4 +82,11 @@
   --color-grey-800: #2e3038;
   --color-grey-900: #17181c;
   --color-grey-950: #101113;
+
+  --site--margin: clamp(1rem, 0.5rem + 2.5vw, 3rem);
+}
+
+@utility site-container {
+  margin-inline: auto;
+  width: calc(100% - var(--site--margin) * 2);
 }
