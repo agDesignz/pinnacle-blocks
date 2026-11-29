@@ -1,0 +1,15 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "pinnacle/button",
+  "title": "button",
+  "category": "design",
+  "attributes": {
+    "variant": { "type": "string", "default": "gold" },
+    "linkUrl": { "type": "string" },
+    "content": { "type": "string" }
+  },
+  "supports": { "align": ["full"], "html": false },
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}
