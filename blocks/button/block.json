@@ -10,6 +10,5 @@
     "content": { "type": "string" }
   },
   "supports": { "align": ["full"], "html": false },
-  "editorScript": "file:./index.js",
-  "render": "file:./render.php"
+  "editorScript": "file:./index.js"
 }

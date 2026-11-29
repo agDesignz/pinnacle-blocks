@@ -1,0 +1,32 @@
+.pinnacle-btn {
+  @apply relative h-12 flex justify-center items-center bg-white text-green-600;
+}
+
+.pinnacle-btn::after {
+  content: "";
+  @apply absolute bottom-0 h-0 w-full bg-green-600 text-white transition-[height];
+}
+
+.pinnacle-btn h3 {
+  @apply z-20 transition-colors;
+}
+
+.pinnacle-btn:hover:after {
+  @apply h-full;
+}
+
+.pinnacle-btn:hover * {
+  @apply text-white;
+}
+
+/* .pinnacle-btn__content {
+  @apply h-full w-full flex justify-center items-center bg-white text-green-600;
+}
+
+.pinnacle-btn__content--overlay {
+  @apply absolute bottom-0 h-0 bg-green-600 text-white overflow-hidden transition-[height] duration-250;
+}
+
+.pinnacle-btn:hover .pinnacle-btn__content {
+  @apply h-full;
+} */
