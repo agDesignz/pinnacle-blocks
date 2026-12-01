@@ -5,10 +5,11 @@
   "title": "button",
   "category": "design",
   "attributes": {
-    "variant": { "type": "string", "default": "gold" },
-    "linkUrl": { "type": "string" },
-    "content": { "type": "string" }
+    "variant": { "type": "string", "default": "" },
+    "url": { "type": "string", "default": "" },
+    "label": { "type": "string", "default": "" }
   },
   "supports": { "align": ["full"], "html": false },
-  "editorScript": "file:./index.js"
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
 }

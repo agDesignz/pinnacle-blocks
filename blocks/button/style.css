@@ -7,7 +7,7 @@
   @apply absolute bottom-0 h-0 w-full bg-green-600 text-white transition-[height];
 }
 
-.pinnacle-btn h3 {
+.pinnacle-btn * {
   @apply z-20 transition-colors;
 }
 
@@ -15,8 +15,17 @@
   @apply h-full;
 }
 
-.pinnacle-btn:hover * {
-  @apply text-white;
+.pinnacle-btn,
+.is-variant-icon {
+  @apply aspect-square;
+}
+.pinnacle-btn,
+.is-variant-icon:hover * {
+  @apply text-white fill-white;
+}
+
+.pinnacle-btn > svg {
+  @apply h-6 fill-green-600;
 }
 
 /* .pinnacle-btn__content {

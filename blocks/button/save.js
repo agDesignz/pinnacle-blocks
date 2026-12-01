@@ -8,10 +8,7 @@ export default function Edit() {
   return (
     <>
       <a {...blockProps} href="#">
-        {/* <div className="pinnacle-btn__content">Button Here</div>
-        <div className="pinnacle-btn__content pinnacle-btn__content--overlay"> */}
         <h3>Button Here</h3>
-        {/* </div> */}
       </a>
     </>
   );
