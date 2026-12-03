@@ -35,3 +35,12 @@ add_action( 'after_setup_theme', function () {
 	add_theme_support( 'editor-styles' );
 	add_editor_style( 'build/css/theme.css' );
 } );
+
+
+// Custom Contact DB
+function get_site_contact_info() {
+    if ( class_exists( 'Custom_Contact_DB' ) ) {
+        return Custom_Contact_DB::get_contact_info();
+    }
+    return null;
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "pinnacle/contact-link",
+  "version": "1.0.0",
+  "title": "Contact Link",
+  "category": "design",
+  "icon": "email",
+  "description": "A link to call or email using stored contact information.",
+  "supports": {
+    "html": false
+  },
+  "attributes": {},
+  "textdomain": "pinnacle",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

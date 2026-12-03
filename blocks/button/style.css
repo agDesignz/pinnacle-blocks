@@ -1,10 +1,10 @@
-.pinnacle-btn {
-  @apply relative h-12 flex justify-center items-center bg-white text-green-600;
+/* .pinnacle-btn {
+  @apply relative h-12 flex justify-center items-center bg-white text-green-700;
 }
 
 .pinnacle-btn::after {
   content: "";
-  @apply absolute bottom-0 h-0 w-full bg-green-600 text-white transition-[height];
+  @apply absolute bottom-0 h-0 w-full bg-green-700 text-white transition-[height];
 }
 
 .pinnacle-btn * {
@@ -25,8 +25,8 @@
 }
 
 .pinnacle-btn > svg {
-  @apply h-6 fill-green-600;
-}
+  @apply h-6 fill-green-700;
+} */
 
 /* .pinnacle-btn__content {
   @apply h-full w-full flex justify-center items-center bg-white text-green-600;

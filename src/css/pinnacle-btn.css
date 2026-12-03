@@ -1,0 +1,29 @@
+.pinnacle-btn {
+  @apply relative h-12 flex justify-center items-center bg-white text-green-700;
+}
+
+.pinnacle-btn::after {
+  content: "";
+  @apply absolute bottom-0 h-0 w-full bg-green-700 text-white transition-[height];
+}
+
+.pinnacle-btn * {
+  @apply z-20 transition-colors;
+}
+
+.pinnacle-btn:hover:after {
+  @apply h-full;
+}
+
+.pinnacle-btn,
+.is-variant-icon {
+  @apply aspect-square;
+}
+.pinnacle-btn,
+.is-variant-icon:hover * {
+  @apply text-white fill-white;
+}
+
+.pinnacle-btn > svg {
+  @apply h-6 fill-green-700;
+}
