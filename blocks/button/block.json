@@ -5,7 +5,7 @@
   "title": "button",
   "category": "design",
   "attributes": {
-    "variant": { "type": "string", "default": "" },
+    "variant": { "type": "string", "default": "gold" },
     "url": { "type": "string", "default": "" },
     "label": { "type": "string", "default": "" }
   },
