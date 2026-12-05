@@ -1,4 +1,9 @@
 <?php
+// Don't load directly.
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $variant = $attributes['variant'] ?? '';
 $url     = $attributes['url'] ?? '';
 $label   = $attributes['label'] ?? '';

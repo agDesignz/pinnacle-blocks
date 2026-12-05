@@ -1,4 +1,8 @@
 <?php
+// Don't load directly.
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 
 // Register all blocks from the manifest
 add_action( 'init', function () {

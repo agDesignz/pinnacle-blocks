@@ -1,19 +1,23 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
-  "name": "pinnacle/solar-header",
+  "name": "pinnacle/header",
   "version": "0.1.0",
   "title": "Pinnacle Header",
   "category": "theme",
   "icon": "smiley",
   "description": "Pinnacle Solar Site Header.",
   "example": {},
-  "attributes": {},
+  "attributes": {
+    "logoId": { "type": "number" },
+    "logoUrl": { "type": "string" },
+    "logoAlt": { "type": "string" },
+    "logoTitle": { "type": "string" }
+  },
   "supports": {
     "html": false
   },
   "textdomain": "Pinnacle Solar",
   "editorScript": "file:./index.js",
-  "render": "file:./render.php",
-  "viewScript": "file:./view.js"
+  "render": "file:./render.php"
 }

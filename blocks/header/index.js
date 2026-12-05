@@ -1,6 +1,5 @@
 import { registerBlockType } from "@wordpress/blocks";
 import metadata from "./block.json";
-// import "./style.css";
 import Edit from "./edit";
 import save from "./save";
 

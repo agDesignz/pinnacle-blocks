@@ -1,11 +1,16 @@
 <?php
+
+// Don't load directly.
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
 $contact = get_site_contact_info();
 
 if ( ! $contact ) {
     return;
-}
-
-$classes = 'flex gap-4 items-center';
+    }
+    
+$classes = 'flex gap-2 items-center';
 
 function getIcon($fileName){
     $file = get_theme_file_path( "blocks/button/icons/{$fileName}.svg" );

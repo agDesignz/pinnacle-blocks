@@ -4,8 +4,10 @@
 @import "tailwindcss/utilities.css";
 @import "./css/index.css" layer(theme);
 @import "./css/pinnacle-btn.css" layer(theme);
-@import "../blocks/section-bg/section.css";
+@import "./css/wp.css" layer(theme);
 @import "../blocks/button/style.css";
+@import "../blocks/header/header.css";
+@import "../blocks/section-bg/section.css";
 @source "../blocks";
 /* @source "../patterns";
 @source "../parts"; */

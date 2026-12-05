@@ -5,7 +5,7 @@ import { ReactComponent as Phone } from "./icons/phone.svg";
 
 export default function Edit() {
   const blockProps = useBlockProps({
-    className: "flex gap-4 items-center",
+    className: "flex gap-2 items-center",
   });
 
   return (

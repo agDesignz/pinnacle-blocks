@@ -1,4 +1,9 @@
 <?php
+// Don't load directly.
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 $id      = $attributes['backgroundId'] ?? 0;
 $variant = $attributes['variant'] ?? 'default';
 $fp      = $attributes['focalPoint'] ?? null;

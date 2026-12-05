@@ -1,12 +1,56 @@
 import { __ } from "@wordpress/i18n";
-import { useBlockProps } from "@wordpress/block-editor";
+import {
+  InspectorControls,
+  MediaUploadCheck,
+  MediaUpload,
+  useBlockProps,
+  InnerBlocks,
+} from "@wordpress/block-editor";
+import { PanelBody } from "@wordpress/components";
 
-export default function Edit() {
-  const blockProps = useBlockProps({ className: "w-full h-48 bg-golden-100" });
+export default function Edit({ attributes, setAttributes }) {
+  const { logoId, logoUrl, logoAlt, logoTitle } = attributes;
+  const blockProps = useBlockProps({
+    className: "pinnacle-header",
+  });
 
   return (
-    <header {...blockProps}>
-      <h2>The is the header</h2>
-    </header>
+    <>
+      <InspectorControls>
+        <PanelBody title={__("Logo", "pinnacle")}>
+          <MediaUploadCheck>
+            <MediaUpload
+              allowedTypes={["image"]}
+              value={logoId}
+              onSelect={(img) =>
+                setAttributes({
+                  logoId: img.id,
+                  logoUrl: img.url,
+                  logoAlt: img.alt,
+                  logoTitle: img.title,
+                })
+              }
+              multiple={false}
+              render={({ open }) => (
+                <>
+                  <button onClick={open}>
+                    {logoUrl === null
+                      ? __("Upload", "pinnacle")
+                      : __("Upload new file", "pinnacle")}
+                  </button>
+                  <p>{logoTitle && logoTitle}</p>
+                </>
+              )}
+            />
+          </MediaUploadCheck>
+        </PanelBody>
+      </InspectorControls>
+      <header {...blockProps}>
+        <img className="pinnacle-header__logo" src={logoUrl} alt={logoAlt} />
+        <div className="pinnacle-header__end-content">
+          <InnerBlocks />
+        </div>
+      </header>
+    </>
   );
 }

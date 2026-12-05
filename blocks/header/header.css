@@ -1,0 +1,7 @@
+.pinnacle-header {
+  @apply absolute flex items-center justify-between inset-x-0 top-0 z-[150] w-full h-auto bg-none py-4;
+}
+
+.pinnacle-header__logo {
+  @apply h-12 w-auto;
+}
