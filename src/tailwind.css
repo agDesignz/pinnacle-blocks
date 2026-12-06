@@ -5,9 +5,13 @@
 @import "./css/index.css" layer(theme);
 @import "./css/pinnacle-btn.css" layer(theme);
 @import "./css/wp.css" layer(theme);
-@import "../blocks/button/style.css";
+@import "./css/utilities.css";
+
+@import "../blocks/button/button.css";
 @import "../blocks/header/header.css";
 @import "../blocks/section-bg/section.css";
+
+/* HTML */
 @source "../blocks";
 /* @source "../patterns";
 @source "../parts"; */
@@ -88,9 +92,4 @@
   --color-grey-950: #101113;
 
   --site--margin: clamp(1rem, 0.5rem + 2.5vw, 3rem);
-}
-
-@utility site-container {
-  margin-inline: auto;
-  width: calc(100% - var(--site--margin) * 2);
 }
