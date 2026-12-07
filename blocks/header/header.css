@@ -3,5 +3,5 @@
 }
 
 .pinnacle-header__logo {
-  @apply h-12 w-auto;
+  @apply h-10 sm:h-12 w-auto;
 }

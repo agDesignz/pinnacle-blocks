@@ -37,5 +37,5 @@
   @apply col-span-full self-center font-display text-3xl leading-[1.4] xs:text-4xl md:text-5xl text-green-400;
 }
 .is-variant-hero .pinnacle-section__content > p {
-  @apply self-center text-xl text-golden-50;
+  @apply self-center text-xl sm:text-2xl text-golden-50;
 }

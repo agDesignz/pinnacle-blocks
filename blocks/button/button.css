@@ -1,10 +1,27 @@
-/* .pinnacle-btn {
-  @apply relative h-12 flex justify-center items-center bg-white text-green-700;
+.is-variant-icon {
+  --btn-color-1: var(--color-green-700);
+  --btn-color-2: var(--color-white);
+  @apply aspect-square;
+}
+
+.is-variant-gold {
+  --btn-color-1: var(--color-blue-700);
+  --btn-color-2: var(--color-golden-300);
+  @apply size-fit;
+}
+
+.pinnacle-btn--text {
+  @apply size-fit font-normal text-xl px-6 text-(--btn-color-1);
+}
+
+.pinnacle-btn {
+  @apply relative h-10 sm:h-12 flex justify-center
+    items-center bg-(--btn-color-2) text-(--btn-color-1);
 }
 
 .pinnacle-btn::after {
   content: "";
-  @apply absolute bottom-0 h-0 w-full bg-green-700 text-white transition-[height];
+  @apply absolute bottom-0 h-0 w-full bg-(--btn-color-1) text-(--btn-color-2) transition-[height];
 }
 
 .pinnacle-btn * {
@@ -15,27 +32,10 @@
   @apply h-full;
 }
 
-.pinnacle-btn,
-.is-variant-icon {
-  @apply aspect-square;
-}
-.pinnacle-btn,
-.is-variant-icon:hover * {
-  @apply text-white fill-white;
+.pinnacle-btn:hover * {
+  @apply text-(--btn-color-2) fill-(--btn-color-2);
 }
 
 .pinnacle-btn > svg {
-  @apply h-6 fill-green-700;
-} */
-
-/* .pinnacle-btn__content {
-  @apply h-full w-full flex justify-center items-center bg-white text-green-600;
+  @apply h-6 fill-(--btn-color-1);
 }
-
-.pinnacle-btn__content--overlay {
-  @apply absolute bottom-0 h-0 bg-green-600 text-white overflow-hidden transition-[height] duration-250;
-}
-
-.pinnacle-btn:hover .pinnacle-btn__content {
-  @apply h-full;
-} */

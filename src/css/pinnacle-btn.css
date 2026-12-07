@@ -1,4 +1,4 @@
-.is-variant-icon {
+/* .is-variant-icon {
   --btn-color-1: var(--color-green-700);
   --btn-color-2: var(--color-white);
   @apply aspect-square;
@@ -38,4 +38,4 @@
 
 .pinnacle-btn > svg {
   @apply h-6 fill-(--btn-color-1);
-}
+} */
