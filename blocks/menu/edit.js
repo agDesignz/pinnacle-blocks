@@ -6,7 +6,9 @@ export default function Edit() {
 
   return (
     <section {...blockProps}>
-      <button className="pinnacle-btn is-variant-gold">Menu</button>
+      <button className="pinnacle-btn  pinnacle-btn--text is-variant-gold">
+        Menu
+      </button>
       <div className="menu__content">MENU CONTENTS GO HERE</div>
     </section>
   );
