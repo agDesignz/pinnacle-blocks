@@ -31,10 +31,10 @@ $emailIcon = getIcon('email')
 
 ?>
 <div <?php echo get_block_wrapper_attributes([ 'class' => $classes ] ); ?>>
-    <a class="pinnacle-btn is-variant-icon" href="mailto:<?php echo esc_attr( $contact->email_address ); ?>">
+    <a class="pinnacle-btn is-variant-white" href="mailto:<?php echo esc_attr( $contact->email_address ); ?>">
         <?php echo $emailIcon; ?>
     </a>
-    <a class="pinnacle-btn is-variant-icon" href="tel:<?php echo esc_attr( $contact->phone_number ); ?>">
+    <a class="pinnacle-btn is-variant-white" href="tel:<?php echo esc_attr( $contact->phone_number ); ?>">
         <?php echo $phoneIcon; ?>
     </a>
 </div>

@@ -14,7 +14,7 @@ export default function Edit() {
         href="#"
         onClick={(e) => e.preventDefault()}
         aria-label="email"
-        className="pinnacle-btn is-variant-icon"
+        className="pinnacle-btn is-variant-white"
       >
         <Email />
       </a>
@@ -22,7 +22,7 @@ export default function Edit() {
         href="#"
         onClick={(e) => e.preventDefault()}
         aria-label="phone"
-        className="pinnacle-btn is-variant-icon"
+        className="pinnacle-btn is-variant-white"
       >
         <Phone />
       </a>

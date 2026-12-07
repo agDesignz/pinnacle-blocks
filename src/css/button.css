@@ -1,0 +1,45 @@
+.is-variant-white {
+  --btn-main-fill: var(--color-green-700);
+  --btn-main-bg: var(--color-white);
+  --overlay-fill: var(--btn-main-bg);
+  --overlay-bg: var(--btn-main-fill);
+  @apply aspect-square;
+}
+
+.is-variant-gold {
+  --btn-main-fill: var(--color-blue-700);
+  --btn-main-bg: var(--color-golden-300);
+  --overlay-fill: var(--color-golden-500);
+  --overlay-bg: var(--color-green-700);
+  @apply size-fit;
+}
+
+.pinnacle-btn--text {
+  @apply size-fit font-normal text-xl px-6 text-(--btn-main-fill);
+}
+
+.pinnacle-btn {
+  @apply relative h-10 sm:h-12 flex justify-center
+    items-center bg-(--btn-main-bg) text-(--btn-main-fill);
+}
+
+.pinnacle-btn::after {
+  content: "";
+  @apply absolute bottom-0 h-0 w-full bg-(--overlay-bg) text-(--overlay-fill) transition-[height];
+}
+
+.pinnacle-btn * {
+  @apply z-20 transition-colors;
+}
+
+.pinnacle-btn:hover:after {
+  @apply h-full;
+}
+
+.pinnacle-btn:hover * {
+  @apply text-(--overlay-fill) fill-(--overlay-fill);
+}
+
+.pinnacle-btn > svg {
+  @apply h-6 fill-(--btn-main-fill);
+}

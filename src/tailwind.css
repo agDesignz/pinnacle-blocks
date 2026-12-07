@@ -2,11 +2,11 @@
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/preflight.css" layer(theme);
 @import "tailwindcss/utilities.css";
-/* @import "./css/pinnacle-btn.css" layer(theme); */
+@import "./css/button.css" layer(theme);
 @import "./css/wp.css" layer(theme);
 @import "./css/utilities.css";
 
-@import "../blocks/button/button.css";
+/* @import "../blocks/button/button.css"; */
 @import "../blocks/header/header.css";
 @import "../blocks/section-bg/section.css";
 
