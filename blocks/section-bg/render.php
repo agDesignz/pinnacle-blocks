@@ -27,5 +27,5 @@ if ( 'hero' === $variant ) {
 			<?php echo wp_get_attachment_image( $id, 'full', false, $img_attr ); ?>
 		</div>
 	<?php endif; ?>
-	<div class="pinnacle-section__content site-container"><?php echo $content; ?></div>
+	<div class="pinnacle-section__content u-container-wide"><?php echo $content; ?></div>
 </section>

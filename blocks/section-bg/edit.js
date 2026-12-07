@@ -31,7 +31,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
 
   const innerProps = useInnerBlocksProps(
     {
-      className: "pinnacle-section__content site-container",
+      className: "pinnacle-section__content u-container-wide",
     },
     variant === "hero"
       ? {

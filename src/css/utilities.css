@@ -1,4 +1,4 @@
-@utility site-container {
+@utility u-container-wide {
   margin-inline: auto;
   width: calc(100% - var(--site--margin) * 2);
 }

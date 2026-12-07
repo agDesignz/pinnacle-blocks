@@ -12,7 +12,7 @@ $img_attr = ['alt' => $alt, 'class' => 'pinnacle-header__logo', 'loading' => 'ea
 
 ?>
 <header <?php echo get_block_wrapper_attributes( [ 'class' => 'pinnacle-header' ] ); ?>>
-    <div class="site-container flex justify-between items-center">
+    <div class="u-container-wide flex justify-between items-center">
         <?php echo wp_get_attachment_image( $id, 'full', false, $img_attr ); ?>
         <div class="pinnacle-header__end-content"><?php echo $content ?></div>
     </div>

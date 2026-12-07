@@ -46,9 +46,11 @@ export default function Edit({ attributes, setAttributes }) {
         </PanelBody>
       </InspectorControls>
       <header {...blockProps}>
-        <img className="pinnacle-header__logo" src={logoUrl} alt={logoAlt} />
-        <div className="pinnacle-header__end-content">
-          <InnerBlocks />
+        <div className="u-container-wide flex justify-between items-center">
+          <img className="pinnacle-header__logo" src={logoUrl} alt={logoAlt} />
+          <div className="pinnacle-header__end-content">
+            <InnerBlocks />
+          </div>
         </div>
       </header>
     </>
