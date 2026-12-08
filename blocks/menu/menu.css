@@ -1,3 +1,10 @@
 .menu__content {
-  @apply fixed inset-0 z-200 bg-blue-800 h-48 text-white;
+  @apply fixed overflow-hidden inset-0 z-200 bg-blue-900 h-fit;
+}
+.menu__content--show {
+  @apply h-fit;
+}
+
+.menu__toggle {
+  @apply fixed z-250 right-12;
 }
