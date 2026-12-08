@@ -7,9 +7,10 @@
 @import "./css/utilities.css";
 
 /* @import "../blocks/button/button.css"; */
-@import "../blocks/header/header.css";
-@import "../blocks/menu/menu.css";
-@import "../blocks/section-bg/section.css";
+@import "../blocks/header/style.css";
+@import "../blocks/intro/style.css";
+@import "../blocks/menu/style.css";
+@import "../blocks/section-bg/style.css";
 
 /* HTML */
 @source "../blocks";
@@ -49,7 +50,7 @@
   --breakpoint-xs: 21.875em; /* 350px */
   --breakpoint-sm: 37.5em; /* 600px */
 
-  --color-blue-50: #f3f8ff;
+  --color-blue-50: #e5f1ff;
   --color-blue-100: #cce2ff;
   --color-blue-200: #99c5ff;
   --color-blue-300: #66a8ff;

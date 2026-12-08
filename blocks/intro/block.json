@@ -1,0 +1,27 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "pinnacle/intro",
+  "version": "0.1.0",
+  "title": "Pinnacle Intro",
+  "category": "theme",
+  "icon": "dashicon-menu-alt2",
+  "description": "Pinnacle Solar Intro Block.",
+  "example": {},
+  "attributes": {
+    "heading": {
+      "type": "string",
+      "default": "Who We Are"
+    },
+    "textContent": {
+      "type": "string",
+      "default": "We make going solar exciting and easy. We help you navigate the world of solar energy to find the right solution for you."
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "textdomain": "Pinnacle Solar",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

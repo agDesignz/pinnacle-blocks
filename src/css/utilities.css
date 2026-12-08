@@ -2,3 +2,8 @@
   margin-inline: auto;
   width: calc(100% - var(--site--margin) * 2);
 }
+
+@utility u-container-medium {
+  margin-inline: auto;
+  width: calc(100% - var(--site--margin) * 7);
+}

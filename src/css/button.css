@@ -14,6 +14,13 @@
   @apply size-fit;
 }
 
+.is-variant-blue {
+  --btn-main-fill: var(--color-golden-200);
+  --btn-main-bg: var(--color-blue-800);
+  --overlay-fill: var(--color-golden-200);
+  --overlay-bg: var(--color-blue-700);
+}
+
 .pinnacle-btn--text {
   @apply size-fit font-normal text-xl px-6 text-(--btn-main-fill);
 }
