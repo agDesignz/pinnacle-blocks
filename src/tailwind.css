@@ -3,6 +3,7 @@
 @import "tailwindcss/preflight.css" layer(theme);
 @import "tailwindcss/utilities.css";
 @import "./css/button.css" layer(theme);
+@import "./css/typography.css";
 @import "./css/wp.css" layer(theme);
 @import "./css/utilities.css";
 
@@ -91,6 +92,9 @@
   --color-grey-800: #2e3038;
   --color-grey-900: #17181c;
   --color-grey-950: #101113;
+
+  --font-display: "Roboto", sans-serif;
+  --font-body: "Montserrat", sans-serif;
 
   --site--margin: clamp(1rem, 0.5rem + 2.5vw, 3rem);
 }
