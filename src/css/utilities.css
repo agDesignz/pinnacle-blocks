@@ -7,3 +7,11 @@
   margin-inline: auto;
   width: calc(100% - var(--site--margin) * 7);
 }
+
+@utility u-content-light {
+  @apply text-golden-50;
+}
+
+@utility u-content-dark {
+  @apply text-blue-800;
+}

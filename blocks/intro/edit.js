@@ -11,7 +11,7 @@ export default function Edit({ attributes, setAttributes }) {
   return (
     <section {...blockProps}>
       <div className="intro__container">
-        <div className="intro__content intro__content--lg">
+        <div className="intro__lg">
           <RichText
             tagName="h2"
             placeholder={__("Sub-heading", "pinnacle")}
@@ -30,7 +30,9 @@ export default function Edit({ attributes, setAttributes }) {
             templateLock="all"
           />
         </div>
-        <div className="intro__content intro__content--sm"></div>
+        <div className="intro__divider intro__divider--horizontal"></div>
+        <div className="intro__divider intro__divider--vertical"></div>
+        <div className="intro__sm"></div>
       </div>
     </section>
   );

@@ -3,7 +3,7 @@
 @import "tailwindcss/preflight.css" layer(theme);
 @import "tailwindcss/utilities.css";
 @import "./css/button.css" layer(theme);
-@import "./css/typography.css";
+@import "./css/typography.css" layer(theme);
 @import "./css/wp.css" layer(theme);
 @import "./css/utilities.css";
 

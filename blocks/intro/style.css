@@ -3,7 +3,7 @@
 }
 
 .intro__container {
-  @apply md:u-container-wide lg:u-container-medium flex flex-col md:flex-row md:gap-4;
+  @apply u-content-dark md:u-container-wide lg:u-container-medium flex flex-col md:flex-row md:gap-4;
 }
 
 .intro__lg {

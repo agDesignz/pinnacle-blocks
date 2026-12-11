@@ -1,12 +1,20 @@
-:root {
+/* :root {
   --font-display: var(--wp--preset--font-family--display);
   --font-body: var(--wp--preset--font-family--body);
-}
+} */
 
 h2 {
   @apply text-4xl font-display;
 }
 
 h3 {
-  @apply text-2xl font-light font-body;
+  @apply text-2xl font-light;
+}
+
+h3,
+h4,
+h5,
+h6,
+p {
+  @apply font-body;
 }
