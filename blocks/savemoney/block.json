@@ -1,0 +1,29 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "pinnacle/imagecontent",
+  "version": "0.1.0",
+  "title": "Pinnacle Image Content",
+  "category": "theme",
+  "icon": "embed-photo",
+  "description": "Pinnacle Solar Intro Block.",
+  "example": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    },
+    "textContent": {
+      "type": "string"
+    },
+    "orientation": {
+      "type": "boolean",
+      "default": "false"
+    }
+  },
+  "supports": {
+    "html": false
+  },
+  "textdomain": "Pinnacle Solar",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}
