@@ -1,0 +1,30 @@
+.image-content {
+}
+
+.image-content__container {
+  @apply u-content-dark md:u-container-wide lg:u-container-medium grid md:grid-cols-[3fr_2fr] items-center gap-12 lg:gap-20 xl:gap-30 pt-28 pb-8 md:pb-28;
+}
+
+.image-content__text {
+  @apply u-container-wide md:w-full flex-1 u-content-text;
+}
+
+/* .image-content__image {
+  @apply flex items-center max-md:u-container-wide;
+} */
+
+.image-content__image {
+  @apply flex items-center max-md:u-container-wide max-md:p-[8vw] max-md:bg-golden-100 max-md:rounded-lg;
+}
+
+/* .image-content__image figure {
+  @apply md:aspect-square md:max-h-94;
+} */
+
+.image-content__image figure {
+  @apply aspect-square max-h-[40vw] md:max-h-94;
+}
+
+.image-content__image img {
+  @apply object-cover w-auto h-full;
+}

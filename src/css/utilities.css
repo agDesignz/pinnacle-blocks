@@ -1,3 +1,4 @@
+/* Block ontainers */
 @utility u-container-wide {
   margin-inline: auto;
   width: calc(100% - var(--site--margin) * 2);
@@ -6,8 +7,15 @@
 @utility u-container-medium {
   margin-inline: auto;
   width: calc(100% - var(--site--margin) * 7);
+  max-width: 90rem;
 }
 
+/* Content */
+@utility u-content-text {
+  @apply flex flex-col gap-3 sm:gap-4 md:gap-6;
+}
+
+/* Color Schemes */
 @utility u-content-light {
   @apply text-golden-50;
 }

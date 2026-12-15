@@ -6,6 +6,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 
 $heading = $attributes['heading'] ?? '';
 $textContent = $attributes['textContent'] ?? '';
+$imageId = $attributes['imageId'] ?? 0;
 
 ?>
 
@@ -16,7 +17,11 @@ $textContent = $attributes['textContent'] ?? '';
             <h3><?php echo wp_kses($textContent, []) ?></h3>
         </div>
         <div class="image-content__image">
-          <?php echo $content; ?>
+          <figure class="overflow-hidden">
+            	<?php if ( $imageId ) : ?>
+			<?php echo wp_get_attachment_image( $imageId, 'large', false); ?>
+	<?php endif; ?>
+          </figure>
         </div>
       </div>
     </section>

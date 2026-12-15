@@ -1,3 +1,7 @@
 .wp-site-blocks {
   position: relative;
 }
+
+figure {
+  margin: 0 !important;
+}

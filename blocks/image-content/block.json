@@ -15,9 +15,9 @@
     "textContent": {
       "type": "string"
     },
-    "orientation": {
-      "type": "boolean",
-      "default": "false"
+    "imageId": {
+      "type": "integer",
+      "default": 0
     }
   },
   "supports": {
