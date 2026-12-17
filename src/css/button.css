@@ -9,8 +9,8 @@
 .is-variant-gold {
   --btn-main-fill: var(--color-blue-700);
   --btn-main-bg: var(--color-golden-300);
-  --overlay-fill: var(--color-golden-500);
-  --overlay-bg: var(--color-green-700);
+  --overlay-fill: var(--color-blue-700);
+  --overlay-bg: var(--color-golden-500);
   @apply size-fit;
 }
 
