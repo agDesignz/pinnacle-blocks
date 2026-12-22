@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "pinnacle/benefits",
+  "version": "0.1.0",
+  "title": "Pinnacle Benefits",
+  "category": "theme",
+  "icon": "smiley",
+  "description": "Pinnacle Benefits Block.",
+  "example": {},
+  "attributes": {
+    "heading": {
+      "type": "string"
+    }
+  },
+  "textdomain": "Pinnacle Solar",
+  "editorScript": "file:./index.js",
+  "render": "file:./render.php"
+}

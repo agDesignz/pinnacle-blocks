@@ -8,8 +8,9 @@
 @import "./css/utilities.css";
 
 /* @import "../blocks/button/button.css"; */
+@import "../blocks/benefits/style.css";
 @import "../blocks/header/style.css";
-@import "../blocks/image-content/style.css";
+@import "../blocks/savings/style.css";
 @import "../blocks/intro/style.css";
 @import "../blocks/menu/style.css";
 @import "../blocks/section-bg/style.css";

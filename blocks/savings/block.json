@@ -1,12 +1,12 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
-  "name": "pinnacle/imagecontent",
+  "name": "pinnacle/savings",
   "version": "0.1.0",
-  "title": "Pinnacle Image Content",
+  "title": "Pinnacle Savings",
   "category": "theme",
   "icon": "embed-photo",
-  "description": "Pinnacle Solar Intro Block.",
+  "description": "Pinnacle Savings Block.",
   "example": {},
   "attributes": {
     "heading": {

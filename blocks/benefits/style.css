@@ -1,0 +1,22 @@
+.benefits {
+  @apply bg-green-700;
+}
+.benefits__container {
+  @apply u-content-dark u-container-wide md:u-container-wide lg:u-container-medium grid md:grid-cols-[auto_auto] gap-12 lg:gap-20 xl:gap-30 py-28;
+}
+
+.benefits__content {
+  @apply flex flex-col;
+}
+
+.benefits h2 {
+  @apply text-golden-300 text-[2.5rem] lg:text-5xl;
+}
+
+.benefits__graphics {
+  @apply max-md:row-start-1 md:flex md:justify-end;
+}
+
+.benefits__graphics svg {
+  @apply w-48 fill-golden-300;
+}

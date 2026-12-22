@@ -12,7 +12,7 @@ import { store as coreStore } from "@wordpress/core-data";
 export default function Edit({ attributes, setAttributes }) {
   const { heading, textContent, imageId, imageUrl, imageTitle, imageAlt } =
     attributes;
-  const blockProps = useBlockProps({ className: "image-content" });
+  const blockProps = useBlockProps({ className: "savings" });
 
   const media = useSelect(
     (select) => (imageId ? select(coreStore).getMedia(imageId) : null),
@@ -24,8 +24,8 @@ export default function Edit({ attributes, setAttributes }) {
 
   return (
     <section {...blockProps}>
-      <div className="image-content__container">
-        <div className="image-content__text">
+      <div className="savings__container">
+        <div className="savings__text">
           <RichText
             tagName="h2"
             placeholder={__("Sub-heading", "pinnacle")}
@@ -39,7 +39,7 @@ export default function Edit({ attributes, setAttributes }) {
             onChange={(newVal) => setAttributes({ textContent: newVal })}
           />
         </div>
-        <div className="image-content__image">
+        <div className="savings__image">
           <figure>
             <MediaUploadCheck>
               <MediaUpload
@@ -50,7 +50,7 @@ export default function Edit({ attributes, setAttributes }) {
                   src ? (
                     <>
                       <img src={src} alt={media?.alt_text || ""} />
-                      <div className="image-content__controls">
+                      <div className="savings__controls">
                         <Button variant="secondary" onClick={open}>
                           {__("Replace", "pinnacle")}
                         </Button>

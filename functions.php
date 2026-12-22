@@ -48,3 +48,17 @@ function get_site_contact_info() {
     }
     return null;
 }
+
+function getIcon($folder, $fileName){
+    $file = get_theme_file_path( "blocks/{$folder}/icons/{$fileName}.svg" );
+    if ( is_readable( $file ) ) {
+		$svg = file_get_contents( $file );
+		$svg = preg_replace(
+			'/<svg/',
+			'<svg aria-hidden="true" focusable="false"',
+			$svg,
+			1
+		);
+        }
+    return $svg;
+}
