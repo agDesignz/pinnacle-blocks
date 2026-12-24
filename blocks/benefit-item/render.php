@@ -11,7 +11,7 @@ $plusIcon = getIcon('benefit-item','plus');
 
 ?>
 
-    <div <?php echo get_block_wrapper_attributes( [ 'class' => 'benefit-item' ] ); ?>>
+    <li <?php echo get_block_wrapper_attributes( [ 'class' => 'benefit-item' ] ); ?>>
       <!-- <div class="benefit-item__row benefit-item__row--toggle"> -->
       <?php echo $plusIcon; ?>
       <!-- <div class="benefit-item__content"> -->
@@ -22,4 +22,4 @@ $plusIcon = getIcon('benefit-item','plus');
           <p><?php echo wp_kses($textContent, []) ?></p>
         </div>
       <!-- </div> -->
-    </div>
+    </li>

@@ -18,5 +18,5 @@
 }
 
 .benefits__graphics svg {
-  @apply w-48 fill-golden-300;
+  @apply w-25 sm:w-32 md:w-36 fill-golden-200;
 }

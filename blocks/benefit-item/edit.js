@@ -4,18 +4,18 @@ import { ReactComponent as Plus } from "./icons/plus.svg";
 
 export default function Edit({ attributes, setAttributes }) {
   const { heading, textContent } = attributes;
-  const blockProps = useBlockProps({ className: "benefit-item" });
+  const blockProps = useBlockProps({ className: "benefit-item show" });
 
   return (
-    <div {...blockProps}>
+    <li {...blockProps}>
       <Plus />
-      <div className="benefit-item__content">
-        <RichText
-          tagName="h3"
-          placeholder={__("Item Title", "pinnacle")}
-          value={heading}
-          onChange={(newVal) => setAttributes({ heading: newVal })}
-        />
+      <RichText
+        tagName="h3"
+        placeholder={__("Item Title", "pinnacle")}
+        value={heading}
+        onChange={(newVal) => setAttributes({ heading: newVal })}
+      />
+      <div className="benefit-item__dropdown">
         <RichText
           tagName="p"
           placeholder={__("Text Content", "pinnacle")}
@@ -23,6 +23,6 @@ export default function Edit({ attributes, setAttributes }) {
           onChange={(newVal) => setAttributes({ textContent: newVal })}
         />
       </div>
-    </div>
+    </li>
   );
 }

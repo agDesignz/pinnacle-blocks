@@ -14,9 +14,9 @@ $sunIcon = getIcon('benefits','sun');
     <div class="benefits__container">
         <div class="benefits__content">
             <h2><?php echo wp_kses($heading, []) ?></h2>
-            <div class="benefits__list">
+            <ul class="benefits__list">
                 <?php echo $content; ?>
-            </div>
+            </ul>
         </div>
         <div class="benefits__graphics"><?php echo $sunIcon; ?></div>
     </div>
