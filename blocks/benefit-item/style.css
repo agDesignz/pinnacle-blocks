@@ -7,7 +7,7 @@
 }
 
 .benefit-item h3 {
-  @apply text-inherit font-medium text-[2rem]  py-2 md:py-4;
+  @apply text-inherit font-medium text-[2rem]  py-3 md:py-4;
 }
 
 .benefit-item__row--toggle {

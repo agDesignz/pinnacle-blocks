@@ -7,7 +7,7 @@
 }
 
 .intro__lg {
-  @apply u-container-wide md:w-full flex-1 u-content-text pt-28 pb-8 md:pb-28;
+  @apply u-container-wide md:w-full flex-1 u-content-text u-container-py;
 }
 
 .intro__lg a {

@@ -2,7 +2,7 @@
   @apply bg-green-700;
 }
 .benefits__container {
-  @apply u-content-dark u-container-wide md:u-container-wide lg:u-container-medium grid md:grid-cols-[auto_auto] md:items-start gap-12 md:gap-20 xl:gap-30 py-28;
+  @apply u-content-dark u-container-wide md:u-container-wide lg:u-container-medium grid md:grid-cols-[auto_auto] md:items-start gap-4 md:gap-20 xl:gap-30 u-container-py;
 }
 
 .benefits__content {

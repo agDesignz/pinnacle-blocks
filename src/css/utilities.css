@@ -10,6 +10,10 @@
   max-width: 90rem;
 }
 
+@utility u-container-py {
+  @apply pt-28 pb-8 md:pb-28;
+}
+
 /* Content */
 @utility u-content-text {
   @apply flex flex-col gap-3 sm:gap-4 md:gap-6;

@@ -1,5 +1,5 @@
 .savings__container {
-  @apply u-content-dark md:u-container-wide lg:u-container-medium grid md:grid-cols-[3fr_2fr] items-center gap-12 lg:gap-20 xl:gap-30 pt-28 pb-8 md:pb-28;
+  @apply u-content-dark md:u-container-wide lg:u-container-medium grid md:grid-cols-[3fr_2fr] items-center gap-12 lg:gap-20 xl:gap-30 u-container-py;
 }
 
 .savings__text {
