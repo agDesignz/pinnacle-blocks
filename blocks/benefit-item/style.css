@@ -1,0 +1,35 @@
+.benefit-item {
+  @apply border-t-golden-50/50 border-t grid gap-x-4 md:gap-x-5 px-2 grid-cols-[auto_1fr] items-center grid-rows-[auto_auto] text-golden-50 cursor-pointer hover:bg-green-800 transition-colors;
+}
+
+.benefit-item svg {
+  @apply w-10 aspect-square fill-golden-50 transition-transform;
+}
+
+.benefit-item h3 {
+  @apply text-inherit font-medium text-[2rem]  py-2 md:py-4;
+}
+
+.benefit-item__row--toggle {
+  @apply col-start-2 h-0 overflow-hidden transition-all;
+}
+
+.benefit-item__dropdown {
+  @apply col-start-2 scale-y-0 h-0 origin-top overflow-hidden transition-transform;
+}
+
+.benefit-item p {
+  @apply h-full pb-4 md:pb-5;
+}
+
+.benefit-item.show {
+  @apply bg-green-800;
+}
+
+.benefit-item.show svg {
+  @apply rotate-45;
+}
+
+.benefit-item.show .benefit-item__dropdown {
+  @apply h-auto scale-y-100;
+}

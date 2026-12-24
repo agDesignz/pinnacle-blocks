@@ -17,7 +17,7 @@ export default function Edit({ attributes, setAttributes }) {
             onChange={(newVal) => setAttributes({ heading: newVal })}
           />
           <div className="benefits__list">
-            <InnerBlocks />
+            <InnerBlocks allowedBlocks={["pinnacle/benefit-item"]} />
           </div>
         </div>
         <div className="benefits__graphics">
