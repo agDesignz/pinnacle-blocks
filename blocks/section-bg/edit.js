@@ -35,10 +35,9 @@ export default function Edit({ attributes, setAttributes, clientId }) {
     },
     variant === "hero"
       ? {
-          //allowedBlocks: ["pinnacle/button-pair"], // your block's real name
-          // h1 + tagline = 2 children; show "+" only until the buttons exist
-          //   renderAppender:
-          //     childCount < 3 ? InnerBlocks.ButtonBlockAppender : false,
+          allowedBlocks: ["pinnacle/contact-link"],
+          renderAppender:
+            childCount < 3 ? InnerBlocks.ButtonBlockAppender : false,
         }
       : {},
   );

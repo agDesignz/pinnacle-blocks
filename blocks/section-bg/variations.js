@@ -24,10 +24,33 @@ export function registerVariations() {
           lock: { move: true, remove: true },
         },
       ],
-      // Add your button block here once it exists, e.g. ["pinnacle/button-pair"]
+      ["pinnacle/contact-link"],
     ],
     isActive: ["variant"],
   });
-
-  // Next section type: add another registerBlockVariation({...}) here.
+  registerBlockVariation("pinnacle/section-background", {
+    name: "bg-img",
+    title: "Background Img Section",
+    icon: "smiley",
+    scope: ["inserter"],
+    attributes: { variant: "bg-img" },
+    innerBlocks: [
+      [
+        "core/heading",
+        {
+          level: 2,
+          placeholder: "Headline",
+          lock: { move: true, remove: true },
+        },
+      ],
+      [
+        "core/paragraph",
+        {
+          placeholder: "Tagline",
+          lock: { move: true, remove: true },
+        },
+      ],
+    ],
+    isActive: ["variant"],
+  });
 }

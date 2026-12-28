@@ -5,7 +5,7 @@
   "title": "Section Background",
   "category": "design",
   "attributes": {
-    "variant": { "type": "string", "default": "hero" },
+    "variant": { "type": "string" },
     "fixed": { "type": "boolean", "default": false },
     "backgroundId": { "type": "number" },
     "backgroundUrl": { "type": "string" },
