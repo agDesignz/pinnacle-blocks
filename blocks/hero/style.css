@@ -1,0 +1,10 @@
+.pinnacle-hero {
+  @apply relative h-[90dvh] min-h-[45rem] max-h-[55dvw] h-full pt-26 pb-6 grid gap-6 sm:grid-cols-[1fr_auto] grid-rows-[1fr_auto] u-container-wide;
+}
+
+.pinnacle-hero h1 {
+  @apply col-span-full self-center font-display text-3xl leading-[1.4] xs:text-4xl md:text-5xl text-green-400;
+}
+.pinnacle-hero > p {
+  @apply self-center text-xl sm:text-2xl text-golden-50;
+}
