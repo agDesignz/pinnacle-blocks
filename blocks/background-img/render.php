@@ -23,9 +23,9 @@ if ( $isHero === true ) {
 ?>
 <section <?php echo get_block_wrapper_attributes( [ 'class' => implode( ' ', $classes ) ] ); ?>>
 	<?php if ( $id ) : ?>
-		<div class="pinnacle-section__bg">
+		<div class="pinnacle-background-img__bg">
 			<?php echo wp_get_attachment_image( $id, 'full', false, $img_attr ); ?>
 		</div>
 	<?php endif; ?>
-	<div class="pinnacle-section__content"><?php echo $content; ?></div>
+	<div class="pinnacle-background-img__content"><?php echo $content; ?></div>
 </section>

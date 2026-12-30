@@ -21,7 +21,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
     attributes;
 
   const blockProps = useBlockProps({
-    className: `pinnacle-section is-variant-${variant}${fixed ? " is-fixed" : ""}`,
+    className: `pinnacle-background-img is-variant-${variant}${fixed ? " is-fixed" : ""}`,
   });
 
   const childCount = useSelect(
@@ -31,7 +31,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
 
   const innerProps = useInnerBlocksProps(
     {
-      className: "pinnacle-section__content u-container-wide",
+      className: "pinnacle-background-img__content u-container-wide",
     },
     variant === "hero"
       ? {
@@ -99,7 +99,7 @@ export default function Edit({ attributes, setAttributes, clientId }) {
 
       <section {...blockProps}>
         {backgroundUrl && (
-          <div className="pinnacle-section__bg">
+          <div className="pinnacle-background-img__bg">
             <img
               src={backgroundUrl}
               alt=""

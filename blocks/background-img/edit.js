@@ -17,7 +17,7 @@ export default function Edit({ attributes, setAttributes }) {
   const { isHero, fixed, backgroundId, backgroundUrl, focalPoint } = attributes;
 
   const blockProps = useBlockProps({
-    className: `pinnacle-background-img${variant}${fixed ? " is-fixed" : ""}`,
+    className: `pinnacle-background-img${fixed ? " is-fixed" : ""}`,
   });
 
   const position = focalPoint

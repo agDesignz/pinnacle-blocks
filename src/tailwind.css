@@ -8,13 +8,14 @@
 @import "./css/utilities.css";
 
 /* @import "../blocks/button/button.css"; */
+@import "../blocks/background-img/style.css";
 @import "../blocks/benefit-item/style.css";
 @import "../blocks/benefits/style.css";
 @import "../blocks/header/style.css";
+@import "../blocks/hero/style.css";
 @import "../blocks/savings/style.css";
 @import "../blocks/intro/style.css";
 @import "../blocks/menu/style.css";
-@import "../blocks/section-bg/style.css";
 
 /* HTML */
 @source "../blocks";

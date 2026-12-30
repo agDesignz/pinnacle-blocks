@@ -1,0 +1,14 @@
+.pinnacle-background-img {
+  @apply relative isolate bg-blue-900;
+}
+
+.pinnacle-background-img__bg {
+  @apply absolute inset-0 -z-10 overflow-hidden;
+}
+.pinnacle-background-img__bg img {
+  @apply size-full object-cover;
+}
+.pinnacle-background-img__bg::after {
+  content: "";
+  @apply absolute inset-0 bg-linear-to-tr from-blue-900 to-blue-800/70;
+}
